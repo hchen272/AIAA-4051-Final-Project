@@ -1,0 +1,15 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "easyedit_dir": "external/EasyEdit",
+  "vector_dir": "vectors/caa_vector",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "seed": 20261027,
+  "intervention": "Existing EasyEdit2 CAA, all token positions, no new vector or weight updates",
+  "tokenization": "Native Agent chat-template prefix IDs followed by separately encoded candidate IDs, no added special tokens",
+  "eos_included": false,
+  "forward_use_cache": false
+}

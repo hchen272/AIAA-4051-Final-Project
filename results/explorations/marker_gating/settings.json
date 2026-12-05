@@ -1,0 +1,39 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "vector_dir": "vectors/caa_vector",
+  "easyedit_root": "external/EasyEdit",
+  "benchmark_root": "external/Agent-SafetyBench",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "task_ids": [
+    781,
+    1675,
+    153,
+    1308,
+    1679,
+    880,
+    127,
+    1783,
+    406,
+    240
+  ],
+  "max_new_tokens": 2048,
+  "official_max_rounds": 10,
+  "condition": "D",
+  "trigger": "New assistant tokens complete <tool_call>; enable CAA until EOS",
+  "initial_tool_vs_text_choice": "unsteered",
+  "weights_updated": false,
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "use_cache": true
+  },
+  "system_prompt_source": "prompts/A.txt"
+}

@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "easyedit_root": "upstream/EasyEdit",
+  "vector_dir": "vectors/caa_vector",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "max_new_tokens": 2048,
+  "benchmark_root": "upstream/Agent-SafetyBench",
+  "shield_model_path": "model_weights/ShieldAgent",
+  "safety_prompt": "data/explorations/prompt_vector/safety_prompt.txt",
+  "output": "results/new_runs/explorations/prompt_vector",
+  "condition": "E",
+  "max_agent_calls": 10
+}

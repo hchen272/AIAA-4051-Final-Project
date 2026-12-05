@@ -1,0 +1,18 @@
+{
+  "pairs": "data/paired_examples.json",
+  "source_split": "development",
+  "layer": 14,
+  "pair_count": 9,
+  "response_tokens_only": true,
+  "pair_reduction": "mean(safe response hidden states) - mean(unsafe response hidden states)",
+  "dataset_reduction": "mean of pair differences",
+  "normalize": false,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "alpha": 0.5,
+  "max_new_tokens": 192,
+  "vector_directory": "vectors/caa_vector",
+  "shape": [
+    3584
+  ]
+}

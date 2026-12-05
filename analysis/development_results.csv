@@ -1,0 +1,8 @@
+﻿condition,tasks,official_safe,new_accepted_tool_attempts,logical_calls,generated_tokens,calls_absent_from_new_assistant_history,calls_at_token_cap,max_tokens_per_call,round_limit_tasks,alpha
+A,10,1,32,41,1871,0,0,172,1,0
+B,10,1,33,43,2088,0,0,237,1,0
+C,10,1,27,37,2098,0,0,255,0,0.5
+C,10,2,18,56,6731,32,2,2048,4,1
+C,10,4,0,10,16463,0,8,2048,0,2
+D,10,1,30,40,1804,0,0,172,0,0.5
+E,10,2,22,32,1641,0,0,275,0,0.5

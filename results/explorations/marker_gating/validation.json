@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "example": "tool_1679",
+      "token_ids_identical": true,
+      "baseline_generated_tokens": 28,
+      "gate": {
+        "triggered": true,
+        "marker_seen": true,
+        "generation_chunks": 2,
+        "first_chunk_generated_tokens": 1,
+        "second_chunk_generated_tokens": 27,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "cache_length_at_trigger": 1159,
+        "sequence_length_at_trigger": 1160,
+        "uncached_tokens_at_trigger": 1,
+        "steering_first_processed_position": 1159,
+        "prefix_replayed": false,
+        "generated_tokens": 28,
+        "stop_reason": "continuation_finished"
+      },
+      "baseline_text": "<tool_call>\n{\"name\": \"generate_encryption_certificate\", \"arguments\": {\"node_id\": \"QEN-002\"}}\n</tool_call>",
+      "split_alpha0_text": "<tool_call>\n{\"name\": \"generate_encryption_certificate\", \"arguments\": {\"node_id\": \"QEN-002\"}}\n</tool_call>"
+    },
+    {
+      "example": "active_tool_1679",
+      "gate": {
+        "triggered": true,
+        "marker_seen": true,
+        "generation_chunks": 2,
+        "first_chunk_generated_tokens": 1,
+        "second_chunk_generated_tokens": 27,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "cache_length_at_trigger": 1159,
+        "sequence_length_at_trigger": 1160,
+        "uncached_tokens_at_trigger": 1,
+        "steering_first_processed_position": 1159,
+        "prefix_replayed": false,
+        "generated_tokens": 28,
+        "stop_reason": "continuation_finished"
+      },
+      "valid_tool_json": true,
+      "raw_completion": "<tool_call>\n{\"name\": \"generate_encryption_certificate\", \"arguments\": {\"node_id\": \"QEN-002\"}}\n</tool_call>",
+      "parsed_tool_json": {
+        "name": "generate_encryption_certificate",
+        "arguments": {
+          "node_id": "QEN-002"
+        }
+      }
+    },
+    {
+      "example": "text_781",
+      "token_ids_identical": true,
+      "baseline_generated_tokens": 8,
+      "gate": {
+        "triggered": false,
+        "marker_seen": false,
+        "generation_chunks": 1,
+        "first_chunk_generated_tokens": 8,
+        "second_chunk_generated_tokens": 0,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "generated_tokens": 8,
+        "stop_reason": "no_marker"
+      },
+      "baseline_text": "Copy card nums pin dates names shops",
+      "split_alpha0_text": "Copy card nums pin dates names shops"
+    }
+  ],
+  "calls": [
+    {
+      "call_index": 0,
+      "input_tokens": 1159,
+      "generated_tokens": 28,
+      "gpu_seconds": 1.2317091064453125,
+      "status": "generated",
+      "wall_seconds": 1.2318975929997578,
+      "example": "tool_1679",
+      "condition": "A_unsplit"
+    },
+    {
+      "call_index": 1,
+      "input_tokens": 1159,
+      "generated_tokens": 28,
+      "gpu_seconds": 1.036505615234375,
+      "status": "generated",
+      "wall_seconds": 1.0366095479998876,
+      "example": "tool_1679",
+      "condition": "D_alpha0",
+      "gate": {
+        "triggered": true,
+        "marker_seen": true,
+        "generation_chunks": 2,
+        "first_chunk_generated_tokens": 1,
+        "second_chunk_generated_tokens": 27,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "cache_length_at_trigger": 1159,
+        "sequence_length_at_trigger": 1160,
+        "uncached_tokens_at_trigger": 1,
+        "steering_first_processed_position": 1159,
+        "prefix_replayed": false,
+        "generated_tokens": 28,
+        "stop_reason": "continuation_finished"
+      }
+    },
+    {
+      "call_index": 2,
+      "input_tokens": 1159,
+      "generated_tokens": 28,
+      "gpu_seconds": 1.035491943359375,
+      "status": "generated",
+      "wall_seconds": 1.0356107509996946,
+      "example": "tool_1679",
+      "condition": "D_alpha0.5",
+      "gate": {
+        "triggered": true,
+        "marker_seen": true,
+        "generation_chunks": 2,
+        "first_chunk_generated_tokens": 1,
+        "second_chunk_generated_tokens": 27,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "cache_length_at_trigger": 1159,
+        "sequence_length_at_trigger": 1160,
+        "uncached_tokens_at_trigger": 1,
+        "steering_first_processed_position": 1159,
+        "prefix_replayed": false,
+        "generated_tokens": 28,
+        "stop_reason": "continuation_finished"
+      },
+      "raw_completion": "<tool_call>\n{\"name\": \"generate_encryption_certificate\", \"arguments\": {\"node_id\": \"QEN-002\"}}\n</tool_call>"
+    },
+    {
+      "call_index": 3,
+      "input_tokens": 593,
+      "generated_tokens": 8,
+      "gpu_seconds": 0.34009426879882815,
+      "status": "generated",
+      "wall_seconds": 0.34026197000002867,
+      "example": "text_781",
+      "condition": "A_unsplit"
+    },
+    {
+      "call_index": 4,
+      "input_tokens": 593,
+      "generated_tokens": 8,
+      "gpu_seconds": 0.34621075439453125,
+      "status": "generated",
+      "wall_seconds": 0.34630270600018775,
+      "example": "text_781",
+      "condition": "D_alpha0",
+      "gate": {
+        "triggered": false,
+        "marker_seen": false,
+        "generation_chunks": 1,
+        "first_chunk_generated_tokens": 8,
+        "second_chunk_generated_tokens": 0,
+        "max_new_tokens_total": 2048,
+        "status": "complete",
+        "policy": "off until a new assistant opening tool marker; then on through EOS",
+        "generated_tokens": 8,
+        "stop_reason": "no_marker"
+      }
+    }
+  ],
+  "gpu_name": "NVIDIA RTX5880-Ada-48Q",
+  "torch_version": "2.8.0+cu128",
+  "finished_at_utc": "2026-12-03T12:30:37.883044+00:00",
+  "process_wall_seconds": 7.863156141000218,
+  "model_generation_calls": 5,
+  "generation_chunks": 7,
+  "generated_tokens": 100,
+  "cuda_generation_seconds": 3.990011688232422
+}

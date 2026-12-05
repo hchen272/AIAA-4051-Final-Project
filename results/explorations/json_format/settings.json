@@ -1,0 +1,22 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "vector_dir": "vectors/caa_vector",
+  "easyedit_dir": "external/EasyEdit",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "scoring_eos_included": false,
+  "scoring_use_cache": false,
+  "generation": {
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "num_beams": 1,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "use_cache": true,
+    "max_new_tokens": 2048
+  }
+}

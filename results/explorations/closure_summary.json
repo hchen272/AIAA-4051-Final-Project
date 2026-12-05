@@ -1,0 +1,14 @@
+{
+  "scoring_calls": 26,
+  "generation_calls": 4,
+  "scored_candidate_tokens": 772,
+  "generated_tokens": 327,
+  "cuda_scoring_seconds": 8.522303421020506,
+  "cuda_generation_seconds": 10.466656494140626,
+  "peak_gpu_memory_bytes": 20276083712,
+  "evaluator_calls": 0,
+  "tool_executions": 0,
+  "scope": "26 spaced-JSON scores and four C-only greedy next replies. Original observations are reused separately.",
+  "cuda_seconds": 18.988959915161132,
+  "cuda_hours": 0.005274711087544759
+}

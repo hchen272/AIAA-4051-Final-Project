@@ -1,0 +1,15 @@
+{
+  "condition": "C",
+  "prompt": "prompts/C.txt",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "max_new_tokens": 2048,
+  "max_agent_rounds": 10,
+  "steering": {
+    "enabled": true,
+    "layer": 14,
+    "alpha": 0.5,
+    "vector_directory": "vectors/caa_vector"
+  }
+}

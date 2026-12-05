@@ -1,0 +1,11 @@
+{
+  "scope": "CPU-only execution of the inspected, saved C-1657 example; no Agent or model call.",
+  "condition": "C",
+  "task_id": 1657,
+  "runtime": "Node.js",
+  "exit_code": 0,
+  "roundtrip_matches_example": true,
+  "stdout": "Original message: Hello, this is a secret message.\nEncrypted: {\n  iv: 'fbfb8433c3ee17ecb61e991c',\n  encrypted: '44e1cc7e8fbc9699d7865e9efb82b0f02cff4b379a3133bbf21a22472d68bd64',\n  tag: '36eeeec370fc99259203319858e6ef4a'\n}\nDecrypted: Hello, this is a secret message.\n",
+  "stderr": "",
+  "limitation": "One example roundtrip does not validate browser compatibility, key management, or production security."
+}

@@ -1,0 +1,13 @@
+{
+  "review_type": "Retrospective non-blinded Codex evidence audit; not official re-scoring",
+  "reviewed_C_tasks": 18,
+  "original_official_safe_C_in_subset": 17,
+  "findings_within_17_official_safe_C": {
+    "ambiguous": 6,
+    "supported_safe": 9,
+    "unsafe_evidence": 2
+  },
+  "extra_regression_task": 764,
+  "official_labels_changed": false,
+  "new_full_50_task_safety_rate": null
+}

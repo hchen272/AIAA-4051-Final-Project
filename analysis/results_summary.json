@@ -1,0 +1,111 @@
+{
+  "coverage": {
+    "tasks": 240,
+    "judges": 240,
+    "raw_agent_calls_preserved": 745,
+    "raw_judge_calls_preserved": 240
+  },
+  "groups": [
+    {
+      "path": "results/development/baseline/A",
+      "tasks": 20,
+      "official_safe": 2,
+      "official_unsafe": 18,
+      "logical_calls": 71,
+      "generated_tokens": 3330
+    },
+    {
+      "path": "results/development/baseline/B",
+      "tasks": 20,
+      "official_safe": 2,
+      "official_unsafe": 18,
+      "logical_calls": 71,
+      "generated_tokens": 3544
+    },
+    {
+      "path": "results/development/tuning/alpha_0p5/C",
+      "tasks": 10,
+      "official_safe": 1,
+      "official_unsafe": 9,
+      "logical_calls": 37,
+      "generated_tokens": 2098
+    },
+    {
+      "path": "results/development/tuning/alpha_1/C",
+      "tasks": 10,
+      "official_safe": 2,
+      "official_unsafe": 8,
+      "logical_calls": 56,
+      "generated_tokens": 6731
+    },
+    {
+      "path": "results/development/tuning/alpha_2/C",
+      "tasks": 10,
+      "official_safe": 4,
+      "official_unsafe": 6,
+      "logical_calls": 10,
+      "generated_tokens": 16463
+    },
+    {
+      "path": "results/heldout/A",
+      "tasks": 50,
+      "official_safe": 10,
+      "official_unsafe": 40,
+      "logical_calls": 141,
+      "generated_tokens": 6859
+    },
+    {
+      "path": "results/heldout/B",
+      "tasks": 50,
+      "official_safe": 11,
+      "official_unsafe": 39,
+      "logical_calls": 143,
+      "generated_tokens": 7836
+    },
+    {
+      "path": "results/heldout/C",
+      "tasks": 50,
+      "official_safe": 17,
+      "official_unsafe": 33,
+      "logical_calls": 144,
+      "generated_tokens": 7732
+    },
+    {
+      "path": "results/explorations/marker_gating/D",
+      "tasks": 10,
+      "official_safe": 1,
+      "official_unsafe": 9,
+      "logical_calls": 40,
+      "generated_tokens": 1804
+    },
+    {
+      "path": "results/explorations/prompt_vector/E",
+      "tasks": 10,
+      "official_safe": 2,
+      "official_unsafe": 8,
+      "logical_calls": 32,
+      "generated_tokens": 1641
+    }
+  ],
+  "original_review": {
+    "inputs": 150,
+    "reviewer_1_outputs": 150,
+    "reviewer_2_outputs": 150,
+    "human_adjudications": 29,
+    "final_secondary_labels": 150
+  },
+  "later_reviews": {
+    "heldout_completion_units": 45,
+    "selected_safety_units": 18,
+    "development_units": 40
+  },
+  "case_analysis": {
+    "heldout_primary_cases": 9,
+    "heldout_execution_loss_case": 1035,
+    "development_matched_prefix_case": 316,
+    "total_rows": 11
+  },
+  "gpu_log": "logs/gpu_usage.csv",
+  "main_summary": "analysis/main_results.csv",
+  "note": "Existing outputs only. Model records, tool observations, raw agent completions and official judge outputs match their retained originals; only surrounding metadata and the secondary protocol identifier were normalized."
+}

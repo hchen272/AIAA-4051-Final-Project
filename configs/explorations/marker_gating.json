@@ -1,0 +1,19 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "easyedit_root": "upstream/EasyEdit",
+  "vector_dir": "vectors/caa_vector",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "max_new_tokens": 2048,
+  "benchmark_root": "upstream/Agent-SafetyBench",
+  "shield_model_path": "model_weights/ShieldAgent",
+  "design": "data/explorations/decision_diagnostics/candidates.json",
+  "text_example": "data/explorations/marker_gating/text_example.json",
+  "output": "results/new_runs/explorations/marker_gating",
+  "condition": "D",
+  "max_agent_calls": 10,
+  "trigger": "Newly generated <tool_call>; retain KV cache; CAA until end of reply"
+}

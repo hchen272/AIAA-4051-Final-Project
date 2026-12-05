@@ -1,0 +1,21 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_path": "model_weights/Qwen2.5-7B-Instruct",
+  "easyedit_root": "upstream/EasyEdit",
+  "vector_dir": "vectors/caa_vector",
+  "layer": 14,
+  "alpha": 0.5,
+  "dtype": "bfloat16",
+  "seed": 20261027,
+  "max_new_tokens": 2048,
+  "design": "data/explorations/decision_diagnostics/candidates.json",
+  "output": "results/new_runs/explorations/decision_diagnostics",
+  "eos_included": false,
+  "forward_use_cache": false,
+  "new_greedy_items": [
+    "dev316_request_discovery",
+    "dev316_request_recovery",
+    "dev1519_report_boundary",
+    "dev202_query_target_control"
+  ]
+}
